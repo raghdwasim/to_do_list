@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workflow Daily Pro - Personal Productivity Dashboard</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+
+    <!-- =====================================================
+         SIDEBAR NAVIGATION
+         ===================================================== -->
+    <aside class="sidebar">
+
+      <!-- BRAND -->
+      <div class="brand">
+
+        <!-- DEER LOGO -->
+        <div
+          class="brand-icon deer-logo"
+          aria-label="Workflow Daily Pro"
+          title="Workflow Daily Pro"
+        >
+
+          <svg
+            viewBox="0 0 100 100"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+
+            <!-- ================= ANTLERS ================= -->
+
+            <path
+              d="
+                M38 38
+                C30 28 22 23 14 21
+                M24 25
+                C23 18 20 13 16 9
+                M25 27
+                C19 25 14 21 11 17
+                M32 31
+                C29 24 30 18 33 13
+
+                M62 38
+                C70 28 78 23 86 21
+                M76 25
+                C77 18 80 13 84 9
+                M75 27
+                C81 25 86 21 89 17
+                M68 31
+                C71 24 70 18 67 13
+              "
+              fill="none"
+              stroke="currentColor"
+              stroke-width="4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+
+            <!-- ================= DEER HEAD ================= -->
+
+            <path
+              d="
+                M50 29
+                C36 29 29 39 31 54
+                C33 70 41 81 50 88
+                C59 81 67 70 69 54
+                C71 39 64 29 50 29Z
+              "
+              fill="currentColor"
+            />
+
+            <!-- ================= LEFT EAR ================= -->
+
+            <path
+              d="
+                M34 39
+                C25 34 18 36 13 42
+                C20 45 27 47 34 46Z
+              "
+              fill="currentColor"
+            />
+
+            <!-- ================= RIGHT EAR ================= -->
+
+            <path
+              d="
+                M66 39
+                C75 34 82 36 87 42
+                C80 45 73 47 66 46Z
+              "
+              fill="currentColor"
+            />
+
+            <!-- ================= EYES ================= -->
+
+            <circle
+              cx="43"
+              cy="51"
+              r="2.5"
+              fill="white"
+            />
+
+            <circle
+              cx="57"
+              cy="51"
+              r="2.5"
+              fill="white"
+            />
+
+            <!-- ================= MUZZLE ================= -->
+
+            <ellipse
+              cx="50"
+              cy="67"
+              rx="11"
+              ry="9"
+              fill="white"
+              opacity="0.25"
+            />
+
+            <!-- ================= NOSE ================= -->
+
+            <ellipse
+              cx="50"
+              cy="65"
+              rx="4"
+              ry="3"
+              fill="white"
+            />
+
+            <!-- ================= SMILE ================= -->
+
+            <path
+              d="M46 71 Q50 74 54 71"
+              fill="none"
+              stroke="white"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+
+          </svg>
+
+        </div>
+
+        <!-- BRAND TEXT -->
+        <div class="brand-text">
+          <h2>WORKFLOW</h2>
+          <span>DAILY PRO 💜</span>
+        </div>
+
+      </div>
+
+
+      <!-- =====================================================
+           NAVIGATION
+           ===================================================== -->
+
+      <nav class="nav-menu">
+
+        <button
+          class="nav-item active"
+          data-view="dashboard"
+          type="button"
+        >
+          <i class="fa-solid fa-house"></i>
+          <span>Dashboard</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-view="today"
+          type="button"
+        >
+          <i class="fa-solid fa-list-check"></i>
+          <span>Today's Tasks</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-view="tomorrow"
+          type="button"
+        >
+          <i class="fa-solid fa-calendar-plus"></i>
+          <span>Tomorrow Plan</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-view="mood"
+          type="button"
+        >
+          <i class="fa-solid fa-face-smile"></i>
+          <span>Mood Tracker</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-view="notes"
+          type="button"
+        >
+          <i class="fa-solid fa-note-sticky"></i>
+          <span>Daily Notes</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-view="achievements"
+          type="button"
+        >
+          <i class="fa-solid fa-trophy"></i>
+          <span>Today's Wins</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-view="reflection"
+          type="button"
+        >
+          <i class="fa-solid fa-brain"></i>
+          <span>Daily Reflection</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-view="calendar"
+          type="button"
+        >
+          <i class="fa-solid fa-calendar-days"></i>
+          <span>Calendar</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-view="history"
+          type="button"
+        >
+          <i class="fa-solid fa-clock-rotate-left"></i>
+          <span>History</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-view="settings"
+          type="button"
+        >
+          <i class="fa-solid fa-gear"></i>
+          <span>Settings</span>
+        </button>
+
+      </nav>
+
+
+      <!-- =====================================================
+           SIDEBAR FOOTER
+           ===================================================== -->
+
+      <div class="sidebar-footer">
+
+        <div class="quick-stats-card">
+
+          <span class="q-label">
+            Productivity Rank
+          </span>
+
+          <span
+            class="q-value"
+            id="sidebar-rank"
+          >
+            Focused 🌸
+          </span>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         MAIN CONTENT WRAPPER
+         ===================================================== -->
+
+    <div class="main-wrapper">
+
+
+      <!-- =====================================================
+           TOPBAR
+           ===================================================== -->
+
+      <header class="topbar">
+
+        <!-- TOPBAR LEFT -->
+        <div class="topbar-left">
+
+          <button
+            class="mobile-menu-btn"
+            id="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div class="greeting-box">
+
+            <h1 id="header-greeting">
+              Good morning, Raghd 💜
+            </h1>
+
+            <p id="header-date">
+              Monday, August 17
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- TOPBAR RIGHT -->
+        <div class="topbar-right">
+
+          <!-- SEARCH -->
+          <div class="global-search-container">
+
+            <i
+              class="fa-solid fa-magnifying-glass search-icon"
+            ></i>
+
+            <input
+              type="text"
+              id="global-search-input"
+              placeholder="Search tasks, notes, wins..."
+              autocomplete="off"
+            />
+
+          </div>
+
+
+          <!-- THEME BUTTON -->
+          <button
+            class="icon-btn"
+            id="theme-toggle"
+            type="button"
+            title="Toggle Dark/Light Mode"
+            aria-label="Toggle Dark/Light Mode"
+          >
+            <i class="fa-solid fa-moon"></i>
+          </button>
+
+
+          <!-- QUICK ADD TASK -->
+          <button
+            class="icon-btn"
+            id="quick-add-task-btn"
+            type="button"
+            title="Quick Add Task"
+            aria-label="Quick Add Task"
+          >
+            <i class="fa-solid fa-plus"></i>
+          </button>
+
+        </div>
+
+      </header>
+      <!-- VIEW CONTAINERS -->
+      <main class="content-area">
+
+        <!-- VIEW 1: DASHBOARD -->
+        <section class="view-section active" id="view-dashboard">
+          <div class="welcome-banner">
+            <div class="banner-content">
+              <span class="time-badge" id="time-badge"><i class="fa-solid fa-sun"></i> Morning Energy</span>
+              <h2 id="banner-quote-title">"Small progress is still progress."</h2>
+              <p id="banner-subtitle">Ready to create a beautiful, productive day? Here is your overview.</p>
+              <div class="banner-actions">
+                <button class="btn btn-primary" id="dashboard-add-task-btn"><i class="fa-solid fa-plus"></i> Add New Task</button>
+                <button class="btn btn-secondary" id="refresh-quote-btn"><i class="fa-solid fa-rotate"></i> New Quote</button>
+              </div>
+            </div>
+            <div class="score-gauge-card">
+              <div class="gauge-container">
+                <svg class="gauge-svg" viewBox="0 0 120 120">
+                  <circle class="gauge-bg" cx="60" cy="60" r="52"></circle>
+                  <circle class="gauge-fill" id="score-circle-fill" cx="60" cy="60" r="52"></circle>
+                </svg>
+                <div class="gauge-text">
+                  <span class="gauge-value" id="dashboard-score-val">0%</span>
+                  <span class="gauge-label">Productivity</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- YESTERDAY PLAN REMINDER BANNER -->
+          <div class="reminder-card hidden" id="yesterday-plan-reminder">
+            <div class="reminder-icon"><i class="fa-solid fa-sparkles"></i></div>
+            <div class="reminder-text">
+              <h3>Plan From Yesterday</h3>
+              <p id="yesterday-plan-summary">You scheduled tasks for today. Check them out!</p>
+            </div>
+            <button class="btn btn-sm btn-outline" id="import-tomorrow-btn">Move to Today</button>
+            <button class="close-reminder-btn" id="dismiss-reminder-btn"><i class="fa-solid fa-xmark"></i></button>
+          </div>
+
+          <!-- METRIC CARDS GRID -->
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="m-icon primary"><i class="fa-solid fa-list-check"></i></div>
+              <div class="m-data">
+                <span class="m-title">Today's Tasks</span>
+                <h3 id="m-tasks-count">0 / 0</h3>
+                <div class="progress-bar-sm"><div class="fill" id="m-tasks-progress" style="width: 0%"></div></div>
+              </div>
+            </div>
+
+            <div class="metric-card">
+              <div class="m-icon success"><i class="fa-solid fa-circle-check"></i></div>
+              <div class="m-data">
+                <span class="m-title">Completed</span>
+                <h3 id="m-completed-count">0 Tasks</h3>
+                <span class="m-sub" id="m-completion-rate">0% completion rate</span>
+              </div>
+            </div>
+
+            <div class="metric-card">
+              <div class="m-icon warning"><i class="fa-solid fa-face-smile"></i></div>
+              <div class="m-data">
+                <span class="m-title">Current Mood</span>
+                <h3 id="m-current-mood">Not Logged</h3>
+                <span class="m-sub">Click to set mood</span>
+              </div>
+            </div>
+
+            <div class="metric-card">
+              <div class="m-icon danger"><i class="fa-solid fa-trophy"></i></div>
+              <div class="m-data">
+                <span class="m-title">Today's Wins</span>
+                <h3 id="m-wins-count">0 Achievements</h3>
+                <span class="m-sub">Celebrate your progress</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- DASHBOARD SPLIT CONTENT -->
+          <div class="dashboard-grid">
+            <!-- LEFT: Priority Tasks Preview -->
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3><i class="fa-solid fa-bolt"></i> High Priority Today</h3>
+                <button class="text-link-btn" data-view="today">View All</button>
+              </div>
+              <div class="dash-card-body" id="dash-priority-tasks-list">
+                <!-- JS populated -->
+              </div>
+            </div>
+
+            <!-- RIGHT: Quick Notes & Reflection Status -->
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3><i class="fa-solid fa-heart"></i> Daily Reflections</h3>
+                <button class="text-link-btn" data-view="reflection">Reflect Now</button>
+              </div>
+              <div class="dash-card-body">
+                <div class="reflection-quick-status" id="dash-reflection-status">
+                  <div class="status-indicator incomplete"><i class="fa-regular fa-circle-question"></i> Not filled today</div>
+                  <p>Taking 2 minutes to reflect boosts daily focus and clarity.</p>
+                </div>
+                <hr class="divider">
+                <div class="dash-quote-widget">
+                  <span class="q-label"><i class="fa-solid fa-quote-left"></i> Daily Thought</span>
+                  <p id="dash-quote-body">"Your future self will thank you for the work you do today."</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 2: TODAY'S TASKS -->
+        <section class="view-section" id="view-today">
+          <div class="section-header">
+            <div>
+              <h2>Today's Tasks</h2>
+              <p>Manage, organize, and complete your daily targets</p>
+            </div>
+            <div class="header-actions">
+              <button class="btn btn-outline" id="mark-all-complete-btn"><i class="fa-solid fa-check-double"></i> Complete All</button>
+              <button class="btn btn-outline-danger" id="clear-completed-btn"><i class="fa-solid fa-trash-can"></i> Clear Completed</button>
+              <button class="btn btn-primary" id="add-task-main-btn"><i class="fa-solid fa-plus"></i> Add Task</button>
+            </div>
+          </div>
+
+          <!-- FILTER BAR -->
+          <div class="filter-bar">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="task-search-input" placeholder="Search tasks...">
+            </div>
+
+            <div class="filter-selectors">
+              <select id="task-category-filter">
+                <option value="all">All Categories</option>
+                <option value="Work">Work</option>
+                <option value="Study">Study</option>
+                <option value="Personal">Personal</option>
+                <option value="Health">Health</option>
+                <option value="Projects">Projects</option>
+                <option value="Other">Other</option>
+              </select>
+
+              <select id="task-priority-filter">
+                <option value="all">All Priorities</option>
+                <option value="High">High Priority</option>
+                <option value="Medium">Medium Priority</option>
+                <option value="Low">Low Priority</option>
+              </select>
+
+              <select id="task-sort-by">
+                <option value="created">Sort by Created</option>
+                <option value="priority">Sort by Priority</option>
+                <option value="time">Sort by Scheduled Time</option>
+                <option value="title">Sort by Title</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- TASK LIST CONTAINER -->
+          <div class="tasks-container" id="tasks-list">
+            <!-- JS dynamic content -->
+          </div>
+        </section>
+
+        <!-- VIEW 3: TOMORROW PLAN -->
+        <section class="view-section" id="view-tomorrow">
+          <div class="section-header">
+            <div>
+              <h2>Tomorrow's Plan</h2>
+              <p>Prepare ahead so you can hit the ground running tomorrow</p>
+            </div>
+            <button class="btn btn-primary" id="add-tomorrow-task-btn"><i class="fa-solid fa-plus"></i> Add Tomorrow Task</button>
+          </div>
+
+          <div class="tomorrow-grid">
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3><i class="fa-solid fa-list-ul"></i> Planned Tasks</h3>
+              </div>
+              <div class="dash-card-body" id="tomorrow-tasks-list">
+                <!-- Dynamic tasks for tomorrow -->
+              </div>
+            </div>
+
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3><i class="fa-solid fa-pen-to-square"></i> Tomorrow's Preparation Notes</h3>
+              </div>
+              <div class="dash-card-body">
+                <textarea id="tomorrow-notes-input" class="styled-textarea" placeholder="Write down key priorities, focus areas, or reminders for tomorrow..."></textarea>
+                <div class="textarea-footer">
+                  <span id="tomorrow-notes-saved-status">Auto-saved</span>
+                  <button class="btn btn-sm btn-primary" id="save-tomorrow-notes-btn">Save Notes</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 4: MOOD TRACKER -->
+        <section class="view-section" id="view-mood">
+          <div class="section-header">
+            <div>
+              <h2>Mood Tracker</h2>
+              <p>How are you feeling today, Raghd? Track your emotional well-being</p>
+            </div>
+          </div>
+
+          <div class="mood-container">
+            <div class="dash-card mood-selector-card">
+              <h3>Select Today's Mood</h3>
+              <div class="mood-grid" id="mood-selector-grid">
+                <button class="mood-btn" data-mood="Amazing" data-emoji="😄">
+                  <span class="emoji">😄</span>
+                  <span class="label">Amazing</span>
+                </button>
+                <button class="mood-btn" data-mood="Good" data-emoji="😊">
+                  <span class="emoji">😊</span>
+                  <span class="label">Good</span>
+                </button>
+                <button class="mood-btn" data-mood="Calm" data-emoji="😌">
+                  <span class="emoji">😌</span>
+                  <span class="label">Calm</span>
+                </button>
+                <button class="mood-btn" data-mood="Okay" data-emoji="😐">
+                  <span class="emoji">😐</span>
+                  <span class="label">Okay</span>
+                </button>
+                <button class="mood-btn" data-mood="Sad" data-emoji="😔">
+                  <span class="emoji">😔</span>
+                  <span class="label">Sad</span>
+                </button>
+                <button class="mood-btn" data-mood="Stressed" data-emoji="😣">
+                  <span class="emoji">😣</span>
+                  <span class="label">Stressed</span>
+                </button>
+                <button class="mood-btn" data-mood="Tired" data-emoji="😴">
+                  <span class="emoji">😴</span>
+                  <span class="label">Tired</span>
+                </button>
+                <button class="mood-btn" data-mood="Motivated" data-emoji="🔥">
+                  <span class="emoji">🔥</span>
+                  <span class="label">Motivated</span>
+                </button>
+              </div>
+
+              <div class="mood-note-box">
+                <label for="mood-note-input">Why do you feel this way today? (Optional)</label>
+                <input type="text" id="mood-note-input" placeholder="e.g., Finished a big project, slept well, rainy weather...">
+                <button class="btn btn-primary" id="save-mood-btn" style="margin-top: 15px;"><i class="fa-solid fa-heart"></i> Save Mood Log</button>
+              </div>
+            </div>
+
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3><i class="fa-solid fa-clock-rotate-left"></i> Mood History</h3>
+              </div>
+              <div class="dash-card-body" id="mood-history-list">
+                <!-- JS History list -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 5: DAILY NOTES -->
+        <section class="view-section" id="view-notes">
+          <div class="section-header">
+            <div>
+              <h2>Today's Notes & Thoughts</h2>
+              <p>Capture ideas, learnings, journal entries, and braindumps</p>
+            </div>
+            <div class="save-status-badge" id="notes-save-badge">
+              <i class="fa-solid fa-check"></i> All changes saved
+            </div>
+          </div>
+
+          <div class="dash-card full-notes-card">
+            <textarea id="today-main-notes" class="styled-textarea large" placeholder="Write anything on your mind today... What happened? What did you learn? What ideas sparked?"></textarea>
+            <div class="notes-meta-bar">
+              <span id="notes-word-count">0 words | 0 characters</span>
+              <span id="notes-last-saved-time">Last saved: Never</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 6: TODAY'S WINS -->
+        <section class="view-section" id="view-achievements">
+          <div class="section-header">
+            <div>
+              <h2>Today's Wins & Achievements</h2>
+              <p>Acknowledge every small victory - progress builds momentum!</p>
+            </div>
+            <button class="btn btn-primary" id="add-win-btn"><i class="fa-solid fa-plus"></i> Add Achievement</button>
+          </div>
+
+          <div class="wins-wrapper">
+            <div class="wins-banner">
+              <div class="wins-banner-icon">🏆</div>
+              <div>
+                <h3>Celebrate Your Success</h3>
+                <p>Even small wins like drinking enough water, focusing for 30 minutes, or starting a task count!</p>
+              </div>
+            </div>
+
+            <div class="wins-grid" id="wins-list">
+              <!-- Dynamic Wins Cards -->
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 7: DAILY REFLECTION -->
+        <section class="view-section" id="view-reflection">
+          <div class="section-header">
+            <div>
+              <h2>Daily Reflection</h2>
+              <p>5-question end-of-day check-in for mindfulness and growth</p>
+            </div>
+            <button class="btn btn-primary" id="save-reflection-btn"><i class="fa-solid fa-floppy-disk"></i> Save Reflection</button>
+          </div>
+
+          <div class="reflection-container">
+            <div class="reflection-card">
+              <span class="ref-num">01</span>
+              <h4>What went well today?</h4>
+              <textarea id="ref-q1" class="styled-textarea sm" placeholder="Highlight positive moments, wins, or smooth experiences..."></textarea>
+            </div>
+
+            <div class="reflection-card">
+              <span class="ref-num">02</span>
+              <h4>What was difficult or challenging?</h4>
+              <textarea id="ref-q2" class="styled-textarea sm" placeholder="Reflect on roadblocks or frustrations without judgment..."></textarea>
+            </div>
+
+            <div class="reflection-card">
+              <span class="ref-num">03</span>
+              <h4>What did I learn today?</h4>
+              <textarea id="ref-q3" class="styled-textarea sm" placeholder="A new skill, realization, lesson, or piece of knowledge..."></textarea>
+            </div>
+
+            <div class="reflection-card">
+              <span class="ref-num">04</span>
+              <h4>What am I grateful for today?</h4>
+              <textarea id="ref-q4" class="styled-textarea sm" placeholder="Name 1 to 3 things you truly appreciate today..."></textarea>
+            </div>
+
+            <div class="reflection-card">
+              <span class="ref-num">05</span>
+              <h4>What do I want to improve tomorrow?</h4>
+              <textarea id="ref-q5" class="styled-textarea sm" placeholder="Small actionable adjustments for tomorrow..."></textarea>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 8: CALENDAR -->
+        <section class="view-section" id="view-calendar">
+          <div class="section-header">
+            <div>
+              <h2>Monthly Calendar</h2>
+              <p>View past productivity and track your daily habits visually</p>
+            </div>
+            <div class="calendar-controls">
+              <button class="btn btn-icon" id="cal-prev-month"><i class="fa-solid fa-chevron-left"></i></button>
+              <h3 id="cal-month-year-title">August 2026</h3>
+              <button class="btn btn-icon" id="cal-next-month"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+          </div>
+
+          <div class="calendar-card">
+            <div class="calendar-weekdays">
+              <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+            </div>
+            <div class="calendar-days-grid" id="calendar-days-container">
+              <!-- Dynamic Calendar Days -->
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 9: HISTORY -->
+        <section class="view-section" id="view-history">
+          <div class="section-header">
+            <div>
+              <h2>Productivity History</h2>
+              <p>Review past days logs, scores, mood records, and reflections</p>
+            </div>
+          </div>
+
+          <div class="history-list" id="history-container">
+            <!-- JS populated -->
+          </div>
+        </section>
+
+        <!-- VIEW 10: SETTINGS -->
+        <section class="view-section" id="view-settings">
+          <div class="section-header">
+            <div>
+              <h2>App Settings & Data</h2>
+              <p>Personalize Workflow Daily Pro and manage your local data</p>
+            </div>
+          </div>
+
+          <div class="settings-grid">
+            <!-- PROFILE / THEME -->
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3><i class="fa-solid fa-user-gear"></i> Preferences</h3>
+              </div>
+              <div class="dash-card-body form-layout">
+                <div class="form-group">
+                  <label for="user-name-input">Your Name / Display Name</label>
+                  <input type="text" id="user-name-input" value="Raghd">
+                </div>
+                <div class="form-group">
+                  <label>Theme Mode</label>
+                  <div class="theme-toggle-group">
+                    <button class="btn btn-outline active" id="set-light-theme"><i class="fa-solid fa-sun"></i> Light Mode</button>
+                    <button class="btn btn-outline" id="set-dark-theme"><i class="fa-solid fa-moon"></i> Dark Mode</button>
+                  </div>
+                </div>
+                <button class="btn btn-primary" id="save-preferences-btn">Save Preferences</button>
+              </div>
+            </div>
+
+            <!-- NOTIFICATIONS & REMINDERS -->
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3><i class="fa-solid fa-bell"></i> In-App Reminders</h3>
+              </div>
+              <div class="dash-card-body">
+                <p>Enable browser notifications for daily planning reminders.</p>
+                <div class="toggle-row" style="margin-top: 15px;">
+                  <span>Browser Notifications</span>
+                  <button class="btn btn-outline" id="enable-notifications-btn">Enable Permission</button>
+                </div>
+                <div class="reminder-preview-box" style="margin-top:20px; padding:15px; background:var(--primary-soft); border-radius:12px;">
+                  <span style="font-size:0.85rem; color:var(--primary-dark); font-weight:600;"><i class="fa-solid fa-lightbulb"></i> Friendly Tip</span>
+                  <p style="font-size:0.85rem; margin-top:5px; color:var(--text);">"Don't forget your plan for tomorrow 💜"</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- BACKUP & DATA -->
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3><i class="fa-solid fa-database"></i> Backup & Restore Data</h3>
+              </div>
+              <div class="dash-card-body">
+                <p>All your data is stored locally in your browser (localStorage). Export a backup JSON file anytime.</p>
+                <div class="settings-actions-group" style="margin-top: 15px;">
+                  <button class="btn btn-outline" id="export-data-btn"><i class="fa-solid fa-download"></i> Export Backup (.json)</button>
+                  <label for="import-file-input" class="btn btn-outline" style="cursor:pointer;">
+                    <i class="fa-solid fa-upload"></i> Restore Backup
+                  </label>
+                  <input type="file" id="import-file-input" accept=".json" style="display:none;">
+                </div>
+              </div>
+            </div>
+
+            <!-- DANGER ZONE -->
+            <div class="dash-card danger-card">
+              <div class="dash-card-header">
+                <h3 style="color:var(--danger);"><i class="fa-solid fa-triangle-exclamation"></i> Danger Zone</h3>
+              </div>
+              <div class="dash-card-body">
+                <p>Wipe all tasks, notes, mood entries, and reflections permanently.</p>
+                <button class="btn btn-danger" id="clear-all-data-btn" style="margin-top: 15px;"><i class="fa-solid fa-trash"></i> Clear All App Data</button>
+              </div>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="dash-card full-width">
+              <div class="dash-card-body about-body">
+                <div class="about-logo"><i class="fa-solid fa-sparkles"></i> Workflow Daily Pro</div>
+                <p>Version 1.0.0 &bull; Designed & Built for Personal Excellence 💜</p>
+                <span class="privacy-note"><i class="fa-solid fa-shield-halved"></i> 100% Private. No backend, no trackers, pure local storage.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 11: GLOBAL SEARCH RESULTS VIEW -->
+        <section class="view-section" id="view-search">
+          <div class="section-header">
+            <div>
+              <h2>Search Results</h2>
+              <p id="search-query-subtitle">Matches across tasks, notes, and reflections</p>
+            </div>
+            <button class="btn btn-outline" id="close-search-view-btn"><i class="fa-solid fa-xmark"></i> Close Search</button>
+          </div>
+
+          <div id="search-results-container">
+            <!-- Search items dynamic output -->
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- MOBILE BOTTOM NAVIGATION BAR -->
+  <nav class="mobile-bottom-nav">
+    <button class="mobile-nav-item active" data-view="dashboard">
+      <i class="fa-solid fa-house"></i>
+      <span>Home</span>
+    </button>
+    <button class="mobile-nav-item" data-view="today">
+      <i class="fa-solid fa-list-check"></i>
+      <span>Tasks</span>
+    </button>
+    <button class="mobile-nav-item" data-view="tomorrow">
+      <i class="fa-solid fa-calendar-plus"></i>
+      <span>Tomorrow</span>
+    </button>
+    <button class="mobile-nav-item" data-view="mood">
+      <i class="fa-solid fa-face-smile"></i>
+      <span>Mood</span>
+    </button>
+    <button class="mobile-nav-item" data-view="notes">
+      <i class="fa-solid fa-note-sticky"></i>
+      <span>Notes</span>
+    </button>
+  </nav>
+
+  <!-- TASK MODAL (ADD / EDIT) -->
+  <div class="modal-backdrop" id="task-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="task-modal-title">Add New Task</h3>
+        <button class="close-modal-btn" id="close-task-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="task-form">
+        <input type="hidden" id="task-id">
+        <input type="hidden" id="task-target-type" value="today"> <!-- 'today' or 'tomorrow' -->
+
+        <div class="form-group">
+          <label for="task-title-input">Task Title *</label>
+          <input type="text" id="task-title-input" placeholder="e.g., Complete UI Redesign Brief" required>
+        </div>
+
+        <div class="form-group">
+          <label for="task-desc-input">Description (Optional)</label>
+          <textarea id="task-desc-input" class="styled-textarea sm" placeholder="Details or sub-steps..."></textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="task-category-select">Category</label>
+            <select id="task-category-select">
+              <option value="Work">Work</option>
+              <option value="Study">Study</option>
+              <option value="Personal">Personal</option>
+              <option value="Health">Health</option>
+              <option value="Projects">Projects</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="task-priority-select">Priority</label>
+            <select id="task-priority-select">
+              <option value="Medium">Medium</option>
+              <option value="High">High Priority 🔥</option>
+              <option value="Low">Low Priority</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="task-time-input">Scheduled Time (Optional)</label>
+          <input type="time" id="task-time-input">
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" id="cancel-task-btn">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="save-task-btn">Save Task</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- WIN / ACHIEVEMENT MODAL -->
+  <div class="modal-backdrop" id="win-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Add Today's Win 🏆</h3>
+        <button class="close-modal-btn" id="close-win-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="win-form">
+        <div class="form-group">
+          <label for="win-title-input">What did you achieve today?</label>
+          <input type="text" id="win-title-input" placeholder="e.g., Finished 2 hours of solid deep work" required>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" id="cancel-win-btn">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Achievement</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- DAY HISTORY DETAIL MODAL -->
+  <div class="modal-backdrop" id="history-modal">
+    <div class="modal-card large">
+      <div class="modal-header">
+        <h3 id="history-modal-date">Log Details</h3>
+        <button class="close-modal-btn" id="close-history-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body" id="history-modal-body">
+        <!-- Dynamic History Details -->
+      </div>
+    </div>
+  </div>
+
+  <!-- CONFIRMATION MODAL -->
+  <div class="modal-backdrop" id="confirm-modal">
+    <div class="modal-card sm">
+      <div class="modal-header">
+        <h3 id="confirm-modal-title">Are you sure?</h3>
+        <button class="close-modal-btn" id="close-confirm-modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-modal-msg">This action cannot be undone.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" id="confirm-cancel-btn">Cancel</button>
+        <button class="btn btn-danger" id="confirm-action-btn">Proceed</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATIONS -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Main JavaScript App -->
+  <script src="app.js"></script>
+</body>
+</html>
